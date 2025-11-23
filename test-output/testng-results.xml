@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-23T14:26:08 CST" name="TAMUT TEST Suite" finished-at="2025-11-23T14:26:36 CST" duration-ms="28753">
+    <groups>
+    </groups>
+    <test started-at="2025-11-23T14:26:08 CST" name="Visit Us" finished-at="2025-11-23T14:26:13 CST" duration-ms="5418">
+      <class name="testing_demo.tamut_demo.TestAbout">
+        <test-method signature="testAboutCS()[pri:0, instance:testing_demo.tamut_demo.TestAbout@747ddf94]" started-at="2025-11-23T14:26:08 CST" name="testAboutCS" finished-at="2025-11-23T14:26:13 CST" duration-ms="5357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAboutCS -->
+      </class> <!-- testing_demo.tamut_demo.TestAbout -->
+    </test> <!-- Visit Us -->
+    <test started-at="2025-11-23T14:26:13 CST" name="Search Box" finished-at="2025-11-23T14:26:20 CST" duration-ms="6708">
+      <class name="testing_demo.tamut_demo.TestSearchBox">
+        <test-method signature="testAboutCS()[pri:0, instance:testing_demo.tamut_demo.TestSearchBox@34e9fd99]" started-at="2025-11-23T14:26:13 CST" name="testAboutCS" finished-at="2025-11-23T14:26:20 CST" duration-ms="6703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAboutCS -->
+      </class> <!-- testing_demo.tamut_demo.TestSearchBox -->
+    </test> <!-- Search Box -->
+    <test started-at="2025-11-23T14:26:20 CST" name="Computer Science Department" finished-at="2025-11-23T14:26:26 CST" duration-ms="6363">
+      <class name="testing_demo.tamut_demo.TestDepartmentCS">
+        <test-method signature="testDepartmentCS()[pri:0, instance:testing_demo.tamut_demo.TestDepartmentCS@43bc63a3]" started-at="2025-11-23T14:26:20 CST" name="testDepartmentCS" finished-at="2025-11-23T14:26:26 CST" duration-ms="6360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDepartmentCS -->
+      </class> <!-- testing_demo.tamut_demo.TestDepartmentCS -->
+    </test> <!-- Computer Science Department -->
+    <test started-at="2025-11-23T14:26:26 CST" name="TAMUT Women" finished-at="2025-11-23T14:26:32 CST" duration-ms="5504">
+      <class name="testing_demo.tamut_demo.TestWomenPage">
+        <test-method signature="testAboutCS()[pri:0, instance:testing_demo.tamut_demo.TestWomenPage@22ff4249]" started-at="2025-11-23T14:26:26 CST" name="testAboutCS" finished-at="2025-11-23T14:26:32 CST" duration-ms="5501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAboutCS -->
+      </class> <!-- testing_demo.tamut_demo.TestWomenPage -->
+    </test> <!-- TAMUT Women -->
+    <test started-at="2025-11-23T14:26:32 CST" name="Alumini" finished-at="2025-11-23T14:26:36 CST" duration-ms="4688">
+      <class name="testing_demo.tamut_demo.TestAluminiPage">
+        <test-method signature="testAboutCS()[pri:0, instance:testing_demo.tamut_demo.TestAluminiPage@1165b38]" started-at="2025-11-23T14:26:32 CST" name="testAboutCS" finished-at="2025-11-23T14:26:36 CST" duration-ms="4684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAboutCS -->
+      </class> <!-- testing_demo.tamut_demo.TestAluminiPage -->
+    </test> <!-- Alumini -->
+  </suite> <!-- TAMUT TEST Suite -->
+</testng-results>
